@@ -1,0 +1,23 @@
+{
+  "name": "saturn",
+  "version": "1.0.0",
+  "description": "a simple manager for different tea",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "node": "node index.js",
+    "dev": "nodemon inde.js"
+  },
+  "keywords": [
+    "express",
+    "saturn"
+  ],
+  "author": "Htoo Ko Ko Zaw",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
